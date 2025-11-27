@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="tmkv11/tmkv11.csproj" />
+  <Project Path="tmkv12/tmkv12.csproj" />
+  <Project Path="volTEN/volTEN.csproj" />
+</Solution>
